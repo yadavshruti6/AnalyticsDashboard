@@ -1,4 +1,5 @@
 # Analytics Dashboard
+**Live demo:** https://analyticsdashboard-mh7y.onrender.com
 
 A responsive analytics dashboard built with Next.js, Tailwind CSS, and Recharts. It shows metric cards and line, bar, and pie charts from sample data, with a date display.
 
