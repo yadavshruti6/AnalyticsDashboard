@@ -41,7 +41,7 @@ export default function Dashboard() {
   const [date, setDate] = useState<Date | undefined>(new Date());
 
   return (
-    <main className="min-h-screen bg-gray-50 p-8">
+    <main className="min-h-screen bg-gray-50 p-4 sm:p-8">
       <h1 className="text-3xl font-bold mb-6">Analytics Dashboard</h1>
 
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-8">
