@@ -1,9 +1,23 @@
 # Analytics Dashboard
-**Live demo:** https://analyticsdashboard-mh7y.onrender.com
 
-A responsive analytics dashboard built with Next.js, Tailwind CSS, and Recharts. It shows metric cards and line, bar, and pie charts from sample data, with a date display.
+A responsive analytics dashboard with metric cards and line, bar, and pie charts built from sample data.
 
-## Tech Stack
+**Live demo:** https://analyticsdashboard-mh7y.onrender.com (Render free tier — first load can take ~20 s while it wakes up)
+
+![Screenshot](docs/screenshots/AnalyticsDashboard-screenshot.png)
+
+## What it does
+
+A single-page dashboard showing business metrics at a glance: revenue, users and conversions as metric cards, plus monthly sales as line, bar and pie charts, with a date display.
+
+## Features
+
+- Metric cards with icons (Revenue, Users, Conversions)
+- Line, bar, and pie charts (Recharts)
+- Responsive layout
+- Date display
+
+## Tech stack
 
 - Next.js 13
 - React
@@ -12,23 +26,16 @@ A responsive analytics dashboard built with Next.js, Tailwind CSS, and Recharts.
 - date-fns
 - lucide-react (icons)
 
-## Features
-
-- Metric cards with icons
-- Line, bar, and pie charts (Recharts)
-- Responsive layout
-- Date display
-
-## How to Run
+## Run locally
 
 ```bash
+git clone https://github.com/yadavshruti6/AnalyticsDashboard.git
+cd AnalyticsDashboard
 npm install
 npm run dev
 ```
 
 Then open http://localhost:3000.
-
-Other scripts:
 
 ```bash
 npm run build   # production build
@@ -41,4 +48,4 @@ Small learning project. The charts use sample data defined in the page component
 
 ## Author
 
-**Shruti Yadav** — B.Tech ECE, IIIT Kota (2027)
+Built by **Shruti Yadav** — B.Tech ECE, IIIT Kota (Class of 2027). [GitHub](https://github.com/yadavshruti6) · [LinkedIn](https://www.linkedin.com/in/shruti-yadav-57108a2a3/)
